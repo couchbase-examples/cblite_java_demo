@@ -16,8 +16,8 @@ repositories {
 }
 
 dependencies {
-    implementation("com.couchbase.lite:couchbase-lite-java:3.1.1")
-    testImplementation(platform("org.junit:junit-bom:5.9.1"))
+    implementation("com.couchbase.lite:couchbase-lite-java:3.4.0")
+    testImplementation(platform("org.junit:junit-bom:5.14.4"))
     testImplementation("org.junit.jupiter:junit-jupiter")
 }
 
